@@ -1,0 +1,21 @@
+loan_id,loan_amount,term_months,interest_rate,annual_income,employment_length,home_ownership,purpose,dti,delinq_2yrs,revol_util,total_acc,defaulted
+L001,5000,36,10.65,24000,10+ years,RENT,credit_card,27.65,0,83.7,9,1
+L002,2500,60,15.27,30000,< 1 year,RENT,car,1.0,0,9.4,4,0
+L003,10000,36,13.49,122000,10+ years,MORTGAGE,small_business,8.72,0,98.5,10,0
+L004,3000,36,7.90,49200,3 years,RENT,other,20.0,0,21.0,15,0
+L005,7000,60,16.29,36000,8 years,RENT,wedding,17.94,0,53.9,7,1
+L006,12000,36,11.71,75000,5 years,MORTGAGE,debt_consolidation,5.10,0,32.6,17,0
+L007,8000,36,9.91,42000,2 years,RENT,home_improvement,14.20,1,67.1,11,0
+L008,15000,60,18.39,55000,7 years,OWN,major_purchase,22.30,0,75.3,20,1
+L009,6000,36,12.61,68000,4 years,MORTGAGE,medical,12.90,0,44.8,13,0
+L010,9000,60,19.42,31000,1 year,RENT,credit_card,28.10,2,88.2,8,1
+L011,11000,36,14.11,97000,6 years,MORTGAGE,debt_consolidation,9.70,0,39.6,18,0
+L012,4000,36,8.90,45000,3 years,RENT,vacation,15.30,0,56.5,10,0
+L013,13000,60,17.80,52000,9 years,RENT,small_business,24.60,1,79.1,16,1
+L014,20000,60,13.99,125000,10+ years,OWN,home_improvement,6.80,0,29.4,25,0
+L015,5500,36,11.49,39000,2 years,RENT,car,18.10,0,61.0,9,0
+L016,7500,36,10.99,61000,5 years,MORTGAGE,education,11.20,0,47.2,14,0
+L017,14000,60,20.25,34000,< 1 year,RENT,debt_consolidation,30.40,2,92.7,12,1
+L018,16000,60,12.35,88000,8 years,MORTGAGE,major_purchase,10.40,0,36.8,21,0
+L019,3500,36,9.50,28000,1 year,RENT,medical,19.80,1,72.4,6,1
+L020,1000,36,7.29,22000,2 years,RENT,other,13.50,0,18.3,5,0

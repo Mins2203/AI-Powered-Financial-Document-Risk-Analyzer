@@ -1,0 +1,17 @@
+{
+  "income": {
+    "value": 78000,
+    "currency": "USD",
+    "evidence": "Gross annual income: $78,000"
+  },
+  "liabilities": {
+    "value": 26000,
+    "currency": "USD",
+    "evidence": "Total liabilities are listed as $26,000"
+  },
+  "assets": {
+    "value": 132000,
+    "currency": "USD",
+    "evidence": "Total assets reported: $132,000"
+  }
+}
